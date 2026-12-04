@@ -72,7 +72,8 @@ class mod_collaborativefolders_mod_form extends moodleform_mod {
 
         // Make changing certain settings impossible (except at creation time)
         // Being able to change them would lead to undefined behaviour, so it is forbidden.
-        if ($this->current->instance) { // Only set if editing an existing instance.
+        // Only set if editing an existing instance.
+        if ($this->current->instance) {
             $mform->hardFreeze(['groupmode', 'groupingid', 'teacher']);
         }
 

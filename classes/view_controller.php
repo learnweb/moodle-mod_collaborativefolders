@@ -22,6 +22,7 @@
  * @copyright  2017 Jan Dageförde (Learnweb, University of Münster)
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
+
 namespace mod_collaborativefolders;
 
 use mod_collaborativefolders\local\clients\system_folder_access;
